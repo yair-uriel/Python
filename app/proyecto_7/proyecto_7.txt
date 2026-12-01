@@ -1,0 +1,31 @@
+Proyecto: El Juego del Ahorcado Modular 🪢
+¡Llegaste! Hoy darás el paso más importante hacia el código profesional: dejar de escribir bloques gigantes y dividir tu programa en funciones reutilizables. Aprenderás a crear tus propias funciones con def, a devolver resultados con return y a manejar parámetros dinámicos mediante *args (para recibir una cantidad variable de palabras secretas) y **kwargs (para configurar opciones personalizadas de la partida como el número de vidas o pistas).   
+El Libro De Python
+
+
+El Escenario
+El estudio de videojuegos donde colaboras quiere lanzar una versión clásica pero personalizable del Juego del Ahorcado. Necesitan que el motor del juego sea modular: cada tarea (elegir palabra, dibujar el tablero oculto, validar una letra y verificar si hay ganador) debe estar encapsulada en su propia función. Además, la función principal debe aceptar cualquier cantidad de palabras candidatas sin importar cuántas le pases (*args) y permitir configurar reglas opcionales por nombre (**kwargs).   
+El Libro De Python
+
+
+Requisitos Técnicos del Programa
+
+
+Funciones modulares (def y return): Divide la lógica en al menos 4 funciones pequeñas con responsabilidades claras:
+
+
+elegir_palabra(*palabras): Recibe un número variable de palabras usando *args y devuelve una al azar en minúsculas.
+
+
+mostrar_tablero(palabra_secreta, letras_acertadas): Construye y devuelve el texto con guiones bajos (_) para letras ocultas y muestra las letras ya adivinadas.
+
+
+pedir_letra(letras_usadas): Solicita una letra válida al jugador y asegura que no la haya repetido antes.
+
+
+iniciar_ahorcado(*palabras, **configuracion): Función principal que orquesta el juego usando *args para el banco de palabras y **kwargs para leer parámetros opcionales como vidas (por defecto 6) y pista (por defecto "Sin pista disponible").   
+Python Intermedio - Read the Docs
+
+
+Interacción entre funciones: El bucle principal dentro de iniciar_ahorcado() debe llamar a las funciones auxiliares en cada turno hasta que el jugador complete la palabra o se quede sin vidas.
+

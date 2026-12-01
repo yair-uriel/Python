@@ -1,0 +1,39 @@
+Proyecto: Sistema de Evaluación Crediticia y Préstamos 🏦
+¡Bienvenido! Hasta ahora tus programas ejecutaban instrucciones en línea recta de arriba abajo. Hoy darás el salto hacia la verdadera inteligencia lógica de la programación: tomar decisiones. Combinarás operadores de comparación (>, <, >=, ==), operadores lógicos (and, or, not) y estructuras de control de flujo (if, elif, else) para que tu código evalúe múltiples escenarios y actúe según cada caso.
+
+
+El Escenario
+Trabajas en el área de riesgo financiero de una cooperativa digital. Todos los días reciben decenas de solicitudes de crédito y evaluarlas manualmente toma demasiado tiempo. Tu misión es programar un motor de decisión automatizado que analice el perfil de cada solicitante (edad, ingresos mensuales, puntaje crediticio y reportes negativos) y determine al instante si el crédito es Aprobado, Aprobado con condiciones (requiere codeudor) o Rechazado, explicando exactamente el motivo.
+
+
+Requisitos Técnicos del Programa
+
+
+Captura de datos (input y conversión): Solicita al solicitante su nombre, edad (int), ingresos mensuales (float), puntaje crediticio de 0 a 1000 (int) y si tiene deudas en mora activas ("si" o "no").
+
+
+Operadores de comparación (>=, <, ==): Evalúa si cumple con la mayoría de edad (edad >= 18), si supera el ingreso mínimo requerido (ingresos >= 1500) y su nivel de puntaje crediticio.
+
+
+Operadores lógicos (and, or, not):
+
+
+Convierte la respuesta de deudas en un valor booleano y usa el operador not para validar que el cliente esté libre de reportes negativos.
+
+
+Combina múltiples condiciones simultáneas con and (todas deben cumplirse) y or (basta con que una se cumpla).
+
+
+Control de flujo (if, elif, else): Estructura las reglas de negocio en niveles claros:
+
+
+Primer filtro (Rechazo inmediato): Si es menor de edad (edad < 18) O (or) tiene deudas en mora activas, rechaza la solicitud de inmediato.
+
+
+Segundo filtro (Aprobación directa): Si tiene ingresos iguales o superiores a $2500 Y (and) un puntaje crediticio mayor o igual a 750, aprueba el crédito al 100%.
+
+
+Tercer filtro (Aprobación condicionada): Si tiene ingresos entre $1500 y $2499 O (or) un puntaje entre 600 y 749, aprueba el crédito sujeto a presentar un codeudor.
+
+
+Caso por defecto (else): Si no cumple ninguna de las condiciones anteriores, rechaza la solicitud por capacidad financiera insuficiente.

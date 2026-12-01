@@ -1,0 +1,33 @@
+Proyecto: Analizador de Textos Inteligente 🔍
+¡Bienvenido! Ya sabes recibir datos y hacer cálculos matemáticos. Hoy te sumergirás en las entrañas de las cadenas de texto (strings) en Python. Aprenderás a inspeccionar qué tipo de dato estás manejando (type), a extraer caracteres individuales mediante su posición (index), a recortar fragmentos (sub-strings o slicing) y a transformar el texto con métodos integrados.
+
+
+El Escenario
+Trabajas en el equipo de análisis de datos de una editorial digital. Antes de publicar artículos o reseñas, el equipo editorial necesita una herramienta rápida en consola que inspeccione cualquier párrafo ingresado, verifique el tipo de dato con el que se está trabajando, extraiga letras clave, genere una vista previa corta y entregue métricas rápidas sobre su contenido.
+
+
+Requisitos Técnicos del Programa
+
+
+Entrada de texto y palabras clave (input): Pide al usuario que ingrese un texto o párrafo largo. Después, pídele tres letras (de una en una) que desee buscar dentro de ese texto.
+
+
+Inspección de tipo de dato (type): Verifica e imprime en pantalla el tipo de dato del texto ingresado usando la función type() para confirmar que Python lo almacena como una cadena (str).
+
+
+Normalización de cadenas (strings): Convierte tanto el texto como las tres letras a minúsculas usando .lower(), de modo que el programa no falle si el usuario mezcla mayúsculas y minúsculas.
+
+
+Indexación (index): Extrae y muestra la primera letra ([0]) y la última letra ([-1]) del texto original utilizando corchetes.
+
+
+Extracción de fragmentos (sub-strings / slicing):
+
+
+Crea una vista previa extrayendo únicamente los primeros 15 caracteres del texto ([0:15]).
+
+
+Invierte el orden completo del texto usando slicing inverso ([::-1]).
+
+
+Conteo de apariciones y palabras: Cuenta cuántas veces aparece cada una de las tres letras usando .count(), calcula el total de palabras separando el texto con .split() y len(), y verifica si la palabra "python" está presente en el texto.

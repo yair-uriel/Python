@@ -1,0 +1,24 @@
+Proyecto: Buscador Forense de Números de Serie en Archivos Comprimidos 🔎
+¡Bienvenido al undécimo día! Hoy vas a dominar la biblioteca estándar avanzada de Python, el verdadero "cinturón de herramientas" de cualquier ingeniero de datos o automatización. Aprenderás a descomprimir paquetes de archivos con shutil o zipfile, recorrer árboles completos de directorios con os, localizar patrones complejos de texto usando expresiones regulares (re), registrar marcas de tiempo y medir tiempos de ejecución con datetime y time, y estructurar resultados limpios mediante collections.
+
+
+El Escenario
+El equipo de auditoría informática de una empresa te ha entregado un archivo comprimido (Archivos_Auditoria.zip) que contiene decenas de subcarpetas y documentos de texto dispersos. Dentro de algunos de esos documentos se esconden números de serie confidenciales con un formato estricto: la letra N, seguida de tres letras mayúsculas, un guion y cinco dígitos (por ejemplo: NXYZ-48291). Tu misión es automatizar la descompresión del paquete, rastrear cada subcarpeta, extraer todas las coincidencias exactas, medir cuánto tardó el escaneo y presentar un informe tabular con la fecha del día.
+
+
+Requisitos Técnicos del Programa
+
+
+Compresión y Descompresión (shutil): Crea primero un entorno de prueba comprimido (.zip) con shutil.make_archive() y luego descomprímelo automáticamente en una carpeta de trabajo usando shutil.unpack_archive().
+
+
+Recorrido de directorios (os): Utiliza os.walk() para explorar recursivamente la carpeta descomprimida y acceder a cada archivo .txt sin importar qué tan profundo esté guardado.
+
+
+Expresiones Regulares (re): Define el patrón r"N[A-Z]{3}-\d{5}" y usa re.search() para detectar si el contenido de cada archivo contiene un número de serie válido.
+
+
+Colecciones (collections): Utiliza namedtuple (de collections) para almacenar cada hallazgo de forma estructurada (Archivo, Serie) y Counter para contabilizar cuántas veces aparece cada prefijo detectado.
+
+
+Fechas y rendimiento (datetime y time): Obtén la fecha actual formateada (DD/MM/YYYY) con datetime.date.today() y calcula la duración total de la búsqueda en segundos usando time.time() y math.ceil().

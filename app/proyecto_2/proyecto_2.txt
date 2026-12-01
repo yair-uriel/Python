@@ -1,0 +1,24 @@
+Proyecto: Calculadora de Comisiones Comerciales 💰
+¡Llegaste al segundo nivel! En el proyecto anterior dominaste el texto (strings). Hoy darás el salto hacia la lógica financiera y matemática de Python trabajando con datos numéricos, conversiones de tipo, operadores aritméticos, redondeo y formateo moderno de cadenas.
+
+
+El Escenario
+Trabajas en una empresa comercial donde cada vendedor recibe una comisión fija del 13% sobre el total de sus ventas mensuales. El departamento de recursos humanos necesita automatizar este cálculo porque hacerlo a mano toma demasiado tiempo y genera errores con los decimales. Tu misión es construir una calculadora interactiva que reciba los datos del vendedor, procese el porcentaje exacto y entregue un reporte limpio en pantalla.
+
+
+Requisitos Técnicos del Programa
+
+
+Captura de datos (input): Solicita al usuario su nombre completo y el monto total de sus ventas del mes.
+
+
+Conversión de tipos (casting): Recuerda que input() siempre devuelve texto (str). Convierte el monto de las ventas a un número con decimales (float) para poder operar matemáticamente con él.
+
+
+Operadores y cálculo: Calcula el 13% del total de ventas usando multiplicación (*) y división (/), o multiplicando directamente por 0.13. Almacena el resultado en una variable.
+
+
+Redondeo (round): Ajusta el resultado de la comisión a 2 decimales utilizando la función round().
+
+
+Formateo de salida (f-strings): Muestra un mensaje personalizado que incluya el nombre del vendedor y el monto exacto de su comisión utilizando cadenas formateadas (f"...").

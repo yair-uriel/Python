@@ -1,0 +1,33 @@
+Proyecto: Recetario Digital Persistente con pathlib 📖
+¡Bienvenido! Hasta hoy, toda la información de tus programas desaparecía en cuanto cerrabas la consola. Hoy darás el salto hacia la persistencia de datos: aprenderás a leer, crear, modificar y eliminar archivos .txt directamente en tu sistema operativo utilizando el módulo moderno pathlib, dejando atrás las rutas rígidas de texto para manejar directorios de forma segura tanto en Windows como en Linux o macOS.
+
+
+El Escenario
+Un chef profesional necesita organizar su libro de cocina digital en una carpeta llamada Recetas, dividida por subcarpetas según la categoría (Carnes, Ensaladas, Postres). Tu misión es construir un gestor de consola completo (un sistema CRUD: Crear, Leer, Actualizar y Eliminar) que detecte automáticamente las categorías y archivos .txt disponibles, permita leer el contenido de cualquier receta, crear nuevas recetas desde cero, añadir pasos extras a recetas existentes y eliminar recetas o categorías cuando ya no se necesiten.
+
+
+Requisitos Técnicos del Programa
+
+
+Gestión moderna de rutas (pathlib.Path): Define una carpeta base Recetas en el directorio actual (Path.cwd() / "Recetas") y usa .mkdir(parents=True, exist_ok=True) para garantizar que la estructura inicial exista sin lanzar errores si ya fue creada.
+
+
+Exploración dinámica de directorios: Utiliza .iterdir() y .glob("*.txt") para listar en tiempo real las carpetas de categorías y los archivos de recetas disponibles, además de contar cuántas recetas existen en total.
+
+
+Operaciones completas sobre archivos .txt:
+
+
+Leer (read_text o open(..., "r")): Muestra el contenido completo de la receta seleccionada.
+
+
+Crear (write_text o open(..., "w")): Pide el nombre y el contenido de una nueva receta y guárdala como un archivo .txt dentro de la categoría elegida.
+
+
+Actualizar (open(..., "a")): Abre una receta existente en modo append (añadir al final) para agregar nuevos ingredientes o notas sin borrar lo que ya estaba escrito.
+
+
+Eliminar (unlink y rmdir): Elimina un archivo de receta usando .unlink() o borra una carpeta de categoría vacía usando .rmdir().
+
+
+Arquitectura modular: Divide cada acción en funciones limpias y controla la navegación mediante un menú interactivo en un bucle while.

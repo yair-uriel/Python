@@ -1,0 +1,55 @@
+[
+    {
+        "id": 444,
+        "nombre": "gabite",
+        "tipos": [
+            "dragon",
+            "ground"
+        ],
+        "altura_m": 1.4,
+        "peso_kg": 56.0,
+        "estadisticas": {
+            "hp": 68,
+            "attack": 90,
+            "defense": 65,
+            "special-attack": 50,
+            "special-defense": 55,
+            "speed": 82
+        }
+    },
+    {
+        "id": 2,
+        "nombre": "ivysaur",
+        "tipos": [
+            "grass",
+            "poison"
+        ],
+        "altura_m": 1.0,
+        "peso_kg": 13.0,
+        "estadisticas": {
+            "hp": 60,
+            "attack": 62,
+            "defense": 63,
+            "special-attack": 80,
+            "special-defense": 80,
+            "speed": 60
+        }
+    },
+    {
+        "id": 25,
+        "nombre": "pikachu",
+        "tipos": [
+            "electric"
+        ],
+        "altura_m": 0.4,
+        "peso_kg": 6.0,
+        "estadisticas": {
+            "hp": 35,
+            "attack": 55,
+            "defense": 40,
+            "special-attack": 50,
+            "special-defense": 50,
+            "speed": 90
+        }
+    }
+]

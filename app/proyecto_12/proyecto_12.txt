@@ -1,0 +1,24 @@
+Proyecto: Cliente Interactivo de PokéAPI con Exportación JSON ⚡
+¡Bienvenido! Hoy tus programas saldrán de tu computadora local para conectarse con el mundo exterior a través de Internet. Aprenderás a consumir APIs REST utilizando la librería requests, a interpretar respuestas en formato JSON (el estándar universal de intercambio de datos en la web), a manejar códigos de estado HTTP (200, 404) y a almacenar tus resultados localmente en un archivo .json estructurado utilizando el módulo nativo json.
+
+
+El Escenario
+Estás desarrollando una Pokédex de consola para una comunidad de jugadores competitivos. El programa debe conectarse en tiempo real a los servidores de PokéAPI ([https://pokeapi.co/api/v2/pokemon](https://pokeapi.co/api/v2/pokemon)), permitir buscar cualquier Pokémon tanto por su nombre (ej. "pikachu") como por su número de Pokédex (ej. 25), listar un catálogo paginado de Pokémon disponibles y guardar automáticamente cada Pokémon consultado en un historial local (pokedex_guardada.json) para poder consultarlo sin conexión más adelante.
+
+
+Requisitos Técnicos del Programa
+
+
+Conexión HTTP (requests): Realiza peticiones GET usando requests.get(url, timeout=10) y verifica el código de respuesta (respuesta.status_code == 200 para éxito, 404 si el Pokémon no existe).
+
+
+Búsqueda dual (Nombre o Número): Aprovecha que el endpoint [https://pokeapi.co/api/v2/pokemon/](https://pokeapi.co/api/v2/pokemon/){identificador} acepta tanto el nombre en minúsculas como el ID numérico en la misma URL.
+
+
+Listado paginado (limit y offset): Implementa una opción para consultar la lista general de Pokémon usando parámetros de consulta (?limit=20&offset=0) para mostrar los primeros resultados sin saturar la pantalla.
+
+
+Persistencia local (json): Crea funciones que lean y actualicen un archivo pokedex_guardada.json utilizando json.load() y json.dump(..., indent=4, ensure_ascii=False) para almacenar el ID, nombre, tipos, altura, peso y estadísticas base de cada Pokémon consultado.
+
+
+Para llevar este proyecto a un nivel profesional, vamos a separar las responsabilidades siguiendo el principio de modularidad. En lugar de tener toda la lógica mezclada en un solo archivo gigante, dividiremos el sistema en 4 módulos especializados dentro de una misma carpeta. Cada archivo tendrá un único propósito claro y se comunicará con los demás mediante importaciones (import).

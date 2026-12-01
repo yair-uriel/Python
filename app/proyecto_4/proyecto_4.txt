@@ -1,0 +1,30 @@
+Proyecto: Gestor de Inventario de Tienda Gamer 🎮
+¡Bienvenido! Ya dominas los textos y los números de forma individual. Hoy darás un salto gigante en tu capacidad como programador al aprender a organizar información compleja usando las estructuras de datos fundamentales de Python: listas, diccionarios, tuplas y booleanos.
+
+
+El Escenario
+Has sido contratado para programar el sistema central de inventario de una tienda especializada en videojuegos y hardware. El sistema necesita almacenar productos con sus respectivos precios y cantidades disponibles, mantener un registro inmutable de las categorías oficiales de la tienda y permitir al encargado consultar un producto, agregar uno nuevo y verificar automáticamente si existe disponibilidad en bodega.
+
+
+Requisitos Técnicos del Programa
+
+
+Tupla (tuple): Crea una tupla con las 3 categorías oficiales de la tienda (por ejemplo: "Consolas", "Videojuegos", "Accesorios"). Usa una tupla porque estas categorías son fijas y no deben modificarse durante la ejecución.
+
+
+Lista (list): Crea una lista llamada productos_disponibles con al menos 3 nombres de productos iniciales. Permite que el usuario agregue un cuarto producto usando el método .append().
+
+
+Diccionario (dict): Crea un diccionario que relacione cada producto (clave) con su precio (valor), y otro diccionario que relacione cada producto con su cantidad en stock. Actualiza ambos diccionarios con el nuevo producto ingresado por el usuario.
+
+
+Booleanos (bool):
+
+
+Usa el operador in para verificar si un producto buscado por el usuario existe en el inventario (devuelve True o False).
+
+
+Usa operadores de comparación (>) para evaluar si el producto consultado tiene stock disponible (cantidad > 0) y guarda ese resultado booleano en una variable.
+
+
+Salida estructurada (print): Muestra el resumen del inventario, las categorías fijas, el precio del producto consultado y los estados booleanos de disponibilidad.

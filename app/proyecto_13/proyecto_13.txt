@@ -1,0 +1,30 @@
+Proyecto: Rastreador Web (Spider) Configurable con Scrapy 🕷️
+¡Bienvenido! Hoy darás el salto desde consumir APIs estructuradas hacia la extracción automatizada de datos directamente desde sitios web reales mediante Web Scraping profesional con Scrapy. Aprenderás a crear una clase Spider, configurar cabeceras de navegador (USER_AGENT), extraer elementos HTML con selectores CSS, aceptar argumentos dinámicos desde consola (-a) y exportar los resultados automáticamente a archivos JSON o CSV.
+
+
+El Escenario
+El equipo de investigación académica y comunicaciones necesita monitorear el portal web de nombre ([https://www.nombre.com/](https://www.nombre.com/)). A veces requieren descargar un inventario completo de todos los títulos y enlaces visibles en la portada, y otras veces necesitan filtrar únicamente aquellos elementos que contengan una palabra clave específica (como "psicología", "admisiones" o "becas") para guardar los hallazgos en un archivo estructurado.
+
+
+Requisitos Técnicos del Programa
+
+
+Clase MiSpider(scrapy.Spider): Configura el nombre del spider (name = "nombre"), la URL inicial (start_urls) y el diccionario custom_settings con USER_AGENT y ROBOTSTXT_OBEY = False para evitar bloqueos 403 Forbidden.
+
+
+Modo de operación configurable (__init__ con parámetros): Permite pasar argumentos al spider mediante self.palabra (por defecto None) y self.modo ("todo" o "buscar").
+
+
+Selectores CSS (response.css): Extrae títulos (h1, h2, h3) y enlaces (a con su texto y response.urljoin(href) para convertir rutas relativas en URLs absolutas).
+
+
+Filtrado y Almacenamiento (yield y FEEDS):
+
+
+Si el modo es "todo", emite mediante yield todos los títulos y enlaces encontrados.
+
+
+Si el modo es "buscar", filtra sin distinguir mayúsculas/minúsculas los elementos que contengan la palabra clave solicitada.
+
+
+Configura la exportación automática a un archivo resultados_nombre.json (y resultados_nombre.csv) usando CrawlerProcess para que pueda ejecutarse directamente como un script normal de Python (python proyecto_13.py) con menú interactivo.

@@ -1,0 +1,21 @@
+Proyecto: Desafío del Código Secreto (0 al 100) 🎲
+¡Bienvenido! Hoy tus programas cobran vida propia. Aprenderás a repetir tareas de forma controlada usando bucles (while y for), a introducir el factor sorpresa con el módulo random y a estructurar decisiones múltiples de manera limpia y moderna utilizando match-case (disponible desde Python 3.10).
+
+
+El Escenario
+Estás desarrollando el minijuego principal para una máquina arcade retro. El sistema genera un número secreto aleatorio entre 0 y 100, y el jugador tiene exactamente 8 intentos para descubrirlo. En cada turno, la máquina valida que el número esté dentro del rango permitido, le da pistas de proximidad ("más alto" o "más bajo") y, al terminar la partida, muestra un historial completo de todos los intentos realizados usando un ciclo for.
+
+
+Requisitos Técnicos del Programa
+
+
+Aleatoriedad (random): Importa la librería random y utiliza random.randint(0, 100) para generar el número secreto al iniciar la partida.
+
+
+Bucle de juego (while): Controla el flujo de los turnos mientras el jugador tenga intentos disponibles (intentos_realizados < 8) y aún no haya adivinado el número.
+
+
+Estructura match-case: Evalúa el resultado de cada intento comparando el número ingresado con el número secreto usando guardas condicionales (case _ if ...) para decidir si el jugador ganó, si el número está fuera de rango, o si el número secreto es mayor o menor.
+
+
+Historial y bucle for: Guarda cada número válido ingresado en una lista. Al finalizar el juego (por victoria o por agotar los 8 turnos), recorre esa lista con un bucle for y enumerate() para imprimir el resumen detallado turno por turno.
